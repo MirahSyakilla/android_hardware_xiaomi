@@ -15,6 +15,9 @@ aidl_interface {
                 enabled: false,
             },
         },
+        ndk: {
+            enabled: true,
+        },
     },
     owner: "xiaomi",
     versions_with_info: [
